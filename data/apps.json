@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-22T10:02:03Z",
+  "generated_at": "2026-12-04T05:12:58Z",
   "interfaces": [
     {
       "id": "tv-config",
@@ -18,10 +18,160 @@
       "repository": "FongMi/Release",
       "icon": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/ic_launcher-playstore.png",
       "source_revision": "ca6641c0f9bb61a001f6c11c78debbd94e6403a9",
-      "updated_at": "2026-11-22T10:02:03Z",
+      "updated_at": "2026-12-04T05:12:58Z",
       "history_complete": true,
       "history_signature": "c384fd87e48e38894af7c442a8d184096534857b8259c23a96959fbfcb58fd5c",
       "releases": [
+        {
+          "id": "mobile",
+          "label": "手机版",
+          "platform": "mobile",
+          "version": "5.9.1",
+          "tag_name": "5.9.1",
+          "version_code": null,
+          "notes": [
+            "# 電視版 5.9.1",
+            "改善播放設定的配置。",
+            "直播支援漸進式串流。",
+            "修正片源封面網址與簡介。",
+            "播放頁新增字幕搜尋與翻譯。",
+            "請至「設定 → 模組」更新 MPV。",
+            "改善電視播放設定的遙控器焦點和速度調整。",
+            "統一 Exo 和 MPV 的音軌選擇偏好。",
+            "新增 OCR 圖形字幕辨識，音軌字幕支援 Silero 語音偵測。",
+            "# 手機版 5.9.1",
+            "改善播放設定的配置。",
+            "直播支援漸進式串流。",
+            "修正片源封面網址與簡介。",
+            "播放頁新增字幕搜尋與翻譯。",
+            "請至「設定 → 模組」更新 MPV。",
+            "統一 Exo 和 MPV 的音軌選擇偏好。",
+            "簡化手機版的 mpv.conf 設定介面。",
+            "新增 OCR 圖形字幕辨識，音軌字幕支援 Silero 語音偵測。"
+          ],
+          "updated_at": "2026-12-04T05:12:58Z",
+          "downloads": [
+            {
+              "filename": "mobile-armeabi_v7a.apk",
+              "label": "32 位",
+              "architecture": "armeabi-v7a",
+              "recommended": false,
+              "size": 51894293,
+              "url": "https://github.com/FongMi/Release/releases/download/5.9.1/mobile-armeabi_v7a.apk",
+              "mirrors": [
+                {
+                  "id": "cainisi",
+                  "label": "CDN 1",
+                  "provider": "菜妮丝 CDN",
+                  "url": "https://cns.菜妮丝.top/https://github.com/FongMi/Release/releases/download/5.9.1/mobile-armeabi_v7a.apk"
+                },
+                {
+                  "id": "gh-proxy",
+                  "label": "CDN 2",
+                  "provider": "GH Proxy",
+                  "url": "https://gh-proxy.com/https://github.com/FongMi/Release/releases/download/5.9.1/mobile-armeabi_v7a.apk"
+                }
+              ]
+            },
+            {
+              "filename": "mobile-arm64_v8a.apk",
+              "label": "64 位",
+              "architecture": "arm64-v8a",
+              "recommended": true,
+              "size": 60700995,
+              "url": "https://github.com/FongMi/Release/releases/download/5.9.1/mobile-arm64_v8a.apk",
+              "mirrors": [
+                {
+                  "id": "cainisi",
+                  "label": "CDN 1",
+                  "provider": "菜妮丝 CDN",
+                  "url": "https://cns.菜妮丝.top/https://github.com/FongMi/Release/releases/download/5.9.1/mobile-arm64_v8a.apk"
+                },
+                {
+                  "id": "gh-proxy",
+                  "label": "CDN 2",
+                  "provider": "GH Proxy",
+                  "url": "https://gh-proxy.com/https://github.com/FongMi/Release/releases/download/5.9.1/mobile-arm64_v8a.apk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leanback",
+          "label": "电视版",
+          "platform": "tv",
+          "version": "5.9.1",
+          "tag_name": "5.9.1",
+          "version_code": null,
+          "notes": [
+            "# 電視版 5.9.1",
+            "改善播放設定的配置。",
+            "直播支援漸進式串流。",
+            "修正片源封面網址與簡介。",
+            "播放頁新增字幕搜尋與翻譯。",
+            "請至「設定 → 模組」更新 MPV。",
+            "改善電視播放設定的遙控器焦點和速度調整。",
+            "統一 Exo 和 MPV 的音軌選擇偏好。",
+            "新增 OCR 圖形字幕辨識，音軌字幕支援 Silero 語音偵測。",
+            "# 手機版 5.9.1",
+            "改善播放設定的配置。",
+            "直播支援漸進式串流。",
+            "修正片源封面網址與簡介。",
+            "播放頁新增字幕搜尋與翻譯。",
+            "請至「設定 → 模組」更新 MPV。",
+            "統一 Exo 和 MPV 的音軌選擇偏好。",
+            "簡化手機版的 mpv.conf 設定介面。",
+            "新增 OCR 圖形字幕辨識，音軌字幕支援 Silero 語音偵測。"
+          ],
+          "updated_at": "2026-12-04T05:12:58Z",
+          "downloads": [
+            {
+              "filename": "leanback-armeabi_v7a.apk",
+              "label": "32 位",
+              "architecture": "armeabi-v7a",
+              "recommended": true,
+              "size": 51983808,
+              "url": "https://github.com/FongMi/Release/releases/download/5.9.1/leanback-armeabi_v7a.apk",
+              "mirrors": [
+                {
+                  "id": "cainisi",
+                  "label": "CDN 1",
+                  "provider": "菜妮丝 CDN",
+                  "url": "https://cns.菜妮丝.top/https://github.com/FongMi/Release/releases/download/5.9.1/leanback-armeabi_v7a.apk"
+                },
+                {
+                  "id": "gh-proxy",
+                  "label": "CDN 2",
+                  "provider": "GH Proxy",
+                  "url": "https://gh-proxy.com/https://github.com/FongMi/Release/releases/download/5.9.1/leanback-armeabi_v7a.apk"
+                }
+              ]
+            },
+            {
+              "filename": "leanback-arm64_v8a.apk",
+              "label": "64 位",
+              "architecture": "arm64-v8a",
+              "recommended": false,
+              "size": 60790510,
+              "url": "https://github.com/FongMi/Release/releases/download/5.9.1/leanback-arm64_v8a.apk",
+              "mirrors": [
+                {
+                  "id": "cainisi",
+                  "label": "CDN 1",
+                  "provider": "菜妮丝 CDN",
+                  "url": "https://cns.菜妮丝.top/https://github.com/FongMi/Release/releases/download/5.9.1/leanback-arm64_v8a.apk"
+                },
+                {
+                  "id": "gh-proxy",
+                  "label": "CDN 2",
+                  "provider": "GH Proxy",
+                  "url": "https://gh-proxy.com/https://github.com/FongMi/Release/releases/download/5.9.1/leanback-arm64_v8a.apk"
+                }
+              ]
+            }
+          ]
+        },
         {
           "id": "mobile",
           "label": "手机版",
